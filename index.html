@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wenzone72 Blog – Texnologiya, Dasturlash va Startaplar haqida zamonaviy blog" />
+  <title>Wenzone72 Blog – Kelajak Texnologiyalari</title>
+  <link rel="stylesheet" href="/css/app.css" />
+  <link rel="stylesheet" href="/admin.html">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+ 
+  
+</head>
+<body>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div id="scroll-progress"></div>
+
+  <!-- ===== LOADER SCREEN ===== -->
+  <div id="loader">
+    <div id="loader-inner">
+      <div id="loader-logo-wrap">
+        <span id="loader-logo-text"></span>
+        <div id="loader-bar-wrap">
+          <div id="loader-bar"></div>
+        </div>
+        <span id="loader-percent"></span>
+      </div>
+      <div id="loader-particles"></div>
+    </div>
+  </div>
+
+  <!-- ===== STICKY NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <div id="nav-logo-wrap">
+        <div id="nav-logo-icon">W</div>
+        <div id="nav-logo-text-wrap">
+          <span id="nav-logo-main">Wenzone72</span>
+          <span id="nav-logo-sub">BLOG</span>
+        </div>
+        <!-- Floating stickers beside logo -->
+        <div id="stickers-wrap">
+          <span class="sticker" data-label="HTML">&#60;/&#62;</span>
+          <span class="sticker" data-label="CSS">&#9681;</span>
+          <span class="sticker" data-label="JS">JS</span>
+          <span class="sticker" data-label="UI/UX">&#9752;</span>
+          <span class="sticker" data-label="AI">&#129302;</span>
+          <span class="sticker" data-label="Code">&#128187;</span>
+          <span class="sticker" data-label="Start">&#128640;</span>
+        </div>
+      </div>
+
+      <!-- Desktop Nav Links -->
+      <ul id="nav-links">
+        <li><a href="#hero" class="nav-link active">Bosh sahifa</a></li>
+        <li><a href="#trending" class="nav-link">Trendlar</a></li>
+        <li><a href="#articles" class="nav-link">Maqolalar</a></li>
+        <li><a href="#categories" class="nav-link">Kategoriyalar</a></li>
+        <li><a href="#about" class="nav-link">Haqimizda</a></li>
+        <li><a href="#contact" class="nav-link">Aloqa</a></li>
+      </ul>
+
+      <!-- Search + Hamburger -->
+      <div id="nav-actions">
+        <button id="search-toggle" aria-label="Qidirish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button id="hamburger" aria-label="Menyu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar Dropdown -->
+    <div id="search-bar-wrap">
+      <div id="search-bar-inner">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="search-input" placeholder="Maqola qidiring…" autocomplete="off" />
+        <button id="search-close">✕</button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu">
+      <ul id="mobile-nav-links">
+        <li><a href="#hero" class="mob-link">Bosh sahifa</a></li>
+        <li><a href="#trending" class="mob-link">Trendlar</a></li>
+        <li><a href="#articles" class="mob-link">Maqolalar</a></li>
+        <li><a href="#categories" class="mob-link">Kategoriyalar</a></li>
+        <li><a href="#about" class="mob-link">Haqimizda</a></li>
+        <li><a href="#contact" class="mob-link">Aloqa</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero">
+      <canvas id="particle-canvas"></canvas>
+      <div class="hero-content reveal">
+        <div id="hero-badge">&#9889; 2026 Yil Eng Yaxshi Tech Blogi</div>
+        <h1 id="hero-title">
+          <span id="hero-title-line1">Kelajak</span>
+          <span id="hero-title-line2">Texnologiyalari</span>
+          <span id="hero-title-line3">Haqida</span>
+        </h1>
+        <div id="typing-wrap">
+          <span id="typing-prefix">Men yozaman: </span>
+          <span id="typing-text"></span>
+          <span id="typing-cursor">|</span>
+        </div>
+        <p id="hero-desc">Web dasturlash, sun'iy intellekt, startaplar va dizayn haqida chuqur tahlillar. Wenzone72 – bu sizning raqamli kelajagingizga sayohat.</p>
+        <div id="hero-btns">
+          <a href="#trending" class="btn-primary">Bloglarni Ko'rish</a>
+          <a href="#about" class="btn-outline">Biz Haqimizda</a>
+        </div>
+        <div id="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">150+</span>
+            <span class="hero-stat-label">Maqola</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">50K+</span>
+            <span class="hero-stat-label">O'quvchi</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">12+</span>
+            <span class="hero-stat-label">Kategoriya</span>
+          </div>
+        </div>
+      </div>
+      <div id="hero-scroll-hint">
+        <span>Pastga suring</span>
+        <div id="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ===== TRENDING BLOGS ===== -->
+    <section id="trending">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">&#128293; Trendda</span>
+          <h2 class="section-title">Eng Ko'p O'qilgan <span class="gradient-text">Maqolalar</span></h2>
+          <p class="section-desc">Haftaning eng mashhur va ko'p muhokama qilingan texnologiya maqolalari</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="filter-wrap" class="reveal">
+          <button class="filter-btn active" data-filter="all">Barchasi</button>
+          <button class="filter-btn" data-filter="webdev">Web Dev</button>
+          <button class="filter-btn" data-filter="js">JavaScript</button>
+          <button class="filter-btn" data-filter="ai">AI Tools</button>
+          <button class="filter-btn" data-filter="startup">Startap</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX</button>
+        </div>
+
+        <div id="trending-grid">
+          <!-- Cards will be injected by JS using createElement -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LATEST ARTICLES ===== -->
+    <section id="articles">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">&#128221; So'nggi</span>
+          <h2 class="section-title">Yangi <span class="gradient-text">Maqolalar</span></h2>
+          <p class="section-desc">Eng so'nggi va dolzarb texnologiya yangiliklaridan xabardor bo'ling</p>
+        </div>
+        <div id="articles-list">
+          <!-- Articles injected by JS -->
+        </div>
+        <div class="center-btn reveal">
+          <button class="btn-primary">Barcha Maqolalarni Ko'rish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section id="categories">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">&#128193; Kategoriyalar</span>
+          <h2 class="section-title">Mavzular bo'yicha <span class="gradient-text">Ko'rib Chiqing</span></h2>
+          <p class="section-desc">O'zingizga qiziq bo'lgan soha bo'yicha filtrlang</p>
+        </div>
+        <div id="categories-grid">
+          <!-- Categories injected by JS -->
+        </div>
+      </div>
+    </section>
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about">
+      <div class="section-container">
+        <div id="about-grid">
+          <div id="about-visual" class="reveal">
+            <div id="about-glow-card">
+              <div id="about-avatar">W72</div>
+              <div id="about-orbit1"></div>
+              <div id="about-orbit2"></div>
+              <div id="about-orbit-dot1"></div>
+              <div id="about-orbit-dot2"></div>
+              <div id="about-neon-line"></div>
+            </div>
+          </div>
+          <div id="about-content" class="reveal">
+            <span class="section-tag">&#128161; Biz Haqimizda</span>
+            <h2 class="section-title">Wenzone72 – <span class="gradient-text">Nima Bu?</span></h2>
+            <p class="about-text">Wenzone72 Blog – bu O'zbekistondagi eng zamonaviy texnologiya va dasturlash blogi. Biz web dasturlash, sun'iy intellekt, startap madaniyati va UI/UX dizayni haqida chuqur, professional va o'zbek tilida yozilgan maqolalar taqdim etamiz.</p>
+            <p class="about-text">Maqsadimiz – O'zbek yoshlarini global texnologiya trendlari bilan bog'lash va raqamli iqtisodiyotda o'z o'rnini topishlariga yordam berish.</p>
+            <div id="about-features">
+              <!-- Feature items injected by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS & TECHNOLOGIES ===== -->
+    <section id="skills">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">&#9881; Texnologiyalar</span>
+          <h2 class="section-title">Biz Yoritadigan <span class="gradient-text">Sohalar</span></h2>
+          <p class="section-desc">Quyidagi texnologiyalar va mavzular bo'yicha chuqur bilim oling</p>
+        </div>
+        <div id="skills-grid">
+          <!-- Skills injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ANIMATED COUNTERS ===== -->
+    <section id="counters">
+      <div class="section-container">
+        <div id="counters-grid">
+          <!-- Counters injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ACCORDION ===== -->
+    <section id="faq">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">&#10067; Savol-Javob</span>
+          <h2 class="section-title">Ko'p Beriladigan <span class="gradient-text">Savollar</span></h2>
+          <p class="section-desc">Eng ko'p so'raladigan savollarga javoblar</p>
+        </div>
+        <div id="faq-list">
+          <!-- FAQ items injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">&#11088; Fikrlar</span>
+          <h2 class="section-title">O'quvchilarimiz <span class="gradient-text">Nima Deydi?</span></h2>
+          <p class="section-desc">Minglab o'quvchilarimizdan olingan haqiqiy fikrlar</p>
+        </div>
+        <div id="testimonials-track-wrap">
+          <div id="testimonials-track">
+            <!-- Testimonials injected by JS (duplicated for infinite scroll) -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section id="newsletter">
+      <div class="section-container">
+        <div id="newsletter-box" class="reveal">
+          <div id="newsletter-glow"></div>
+          <span class="section-tag">&#128140; Obuna</span>
+          <h2 class="section-title">Yangiliklardan <span class="gradient-text">Xabardor Bo'ling</span></h2>
+          <p class="newsletter-desc">Har hafta eng yangi va qiziqarli maqolalar to'g'ridan-to'g'ri sizning pochta qutingizga!</p>
+          <div id="newsletter-form-wrap">
+            <input type="email" id="newsletter-input" placeholder="email@manzilingiz.uz" />
+            <button id="newsletter-btn">Obuna Bo'lish</button>
+          </div>
+          <p id="newsletter-hint">&#128274; Spam yo'q. Istalgan vaqt bekor qilishingiz mumkin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">&#128172; Aloqa</span>
+          <h2 class="section-title">Biz bilan <span class="gradient-text">Bog'laning</span></h2>
+          <p class="section-desc">Savollar, hamkorlik va maqola takliflari uchun</p>
+        </div>
+        <div id="contact-grid">
+          <div id="contact-info" class="reveal">
+            <!-- Contact info cards injected by JS -->
+          </div>
+          <div id="contact-form-wrap" class="reveal">
+            <div id="contact-form-card">
+              <h3 id="contact-form-title">Xabar Yuboring</h3>
+              <div class="form-group">
+                <label class="form-label">Ismingiz</label>
+                <input type="text" class="form-input" placeholder="Ismingiznii kiriting" id="cf-name" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-input" placeholder="murodjon72@manzilingiz.com" id="cf-email" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Mavzu</label>
+                <input type="text" class="form-input" placeholder="Xabar mavzusi" id="cf-subject" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Xabar</label>
+                <textarea class="form-input form-textarea" placeholder="Xabaringizni yozing…" id="cf-message"></textarea>
+              </div>
+              <button id="cf-submit" class="btn-primary" style="width:100%">Yuborish &#10148;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div class="w72-social-container">
+    <div class="magnetic-wrap">
+        <a href="https://t.me/wenzone72" target="_blank" class="w72-icon tg">
+            <i class="fab fa-telegram-plane"></i>
+        </a>
+    </div>
+    
+    <div class="magnetic-wrap">
+        <a href="https://www.instagram.com/wenzone72_?igsh=MXcxZm5wZXlneGEwYQ==" target="_blank" class="w72-icon insta">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+</div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="section-container">
+      <div id="footer-grid">
+        <div id="footer-brand">
+          <div id="footer-logo-wrap">
+            <div class="footer-logo-icon">W</div>
+            <span class="footer-logo-text">Wenzone72 Blog</span>
+          </div>
+          <p id="footer-tagline">O'zbekistondagi eng zamonaviy texnologiya va dasturlash blogi. Kelajakni birga quramiz.</p>
+          <div id="footer-socials">
+            <!-- Social icons injected by JS -->
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Sahifalar</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Bosh sahifa</a></li>
+            <li><a href="#trending">Trendlar</a></li>
+            <li><a href="#articles">Maqolalar</a></li>
+            <li><a href="#categories">Kategoriyalar</a></li>
+            <li><a href="#about">Haqimizda</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Kategoriyalar</h4>
+          <ul class="footer-links">
+            <li><a href="#">Web Dasturlash</a></li>
+            <li><a href="#">JavaScript</a></li>
+            <li><a href="#">AI Vositalar</a></li>
+            <li><a href="#">UI/UX Dizayn</a></li>
+            <li><a href="#">Startaplar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Aloqa</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:info@wenzone72.uz">info@wenzone72.uz</a></li>
+            <li><a href="#">Namangan, O'zbekiston</a></li>
+            <li><a href="#">+998 94 677 31 04</a></li>
+            <li><a href="#">Maxfiylik Siyosati</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="footer-bottom">
+        <span id="footer-copy">© 2026 Wenzone72 Blog. Barcha huquqlar himoyalangan.</span>
+        <span id="footer-love">&#10084; bilan O'zbekistonda yaratildi</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button id="back-to-top" aria-label="Yuqoriga qaytish">&#8679;</button>
+
+  <script>
+    (function() {
+        let keys = "";
+        window.addEventListener('keydown', function(e) {
+            keys += e.key.toLowerCase();
+            if (keys.endsWith("72")) {
+                window.location.href = "admin.html";
+            }
+            if (keys.length > 10) keys = keys.substring(5);
+        });
+    })();
+    localStorage.setItem('visit_count', parseInt(localStorage.getItem('visit_count') || 0) + 1)
+</script>
+
+
+
+  <script src="/js/app.js"></script>
+ 
+</body>
+</html>
+
